@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Ashlynne Hawkins conceived and co-built Roomie, led UI and UX, and served as Product Owner and Scrum Master on a four-person BYU team.">
+  <title>Roomie | Ashlynne Hawkins</title>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="navigation.js?v=2" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="wordmark" href="./">Ashlynne Hawkins</a>
+      <nav aria-label="Main navigation">
+        <a href="./#about">About</a>
+        <details class="project-menu">
+          <summary>Projects</summary>
+          <ul class="project-menu-links">
+            <li><a href="./#projects">All projects</a></li>
+            <li><a href="intex.html">Solomon Rise &amp; Care</a></li>
+            <li><a href="roomie.html" aria-current="page">Roomie</a></li>
+            <li><a href="career-launchpad.html">IS Career Launchpad</a></li>
+          </ul>
+        </details>
+        <a href="resume.html">Resume</a>
+        <a class="nav-external" href="https://www.linkedin.com/in/ashlynnehawkins/">LinkedIn</a>
+        <a class="nav-external" href="https://github.com/ash-hawk">GitHub</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="shell case-intro case-intro--text case-study-intro" aria-labelledby="case-title">
+      <a class="button secondary case-study-back" href="./#projects"><span aria-hidden="true">←</span>Back to projects</a>
+      <p class="visually-hidden">BYU Project Management Team Project · Nov 2026</p>
+      <h1 id="case-title">Roomie</h1>
+      <div class="case-study-comparison">
+        <section aria-labelledby="challenge-title">
+          <h2 id="challenge-title">What roommates needed</h2>
+          <p>Our assignment was to find a real problem and build a product around it. We focused on college students figuring out how to run a household together for the first time.</p>
+          <p>Different schedules made it hard to talk in person, and conversations about chores, guests, and shared expenses could get buried in group texts. When expectations and responsibilities stayed unclear, everyday misunderstandings could strain roommate relationships.</p>
+          <p>Many household tools served a broad audience of families, couples, and roommates. We saw a gap in those first weeks of a shared lease, when students needed one place to agree on things like quiet hours and overnight guests and know where to find those agreements later.</p>
+        </section>
+        <section aria-labelledby="role-title">
+          <h2 id="role-title">My role on the team</h2>
+          <p id="scrum-title">I proposed Roomie and wrote our problem statement. Our four-person team wrote a product requirements document (PRD) and used MoSCoW to prioritize features like chore assignments and expense splitting. I served as Product Owner in Sprint 2 and Scrum Master in Sprint 3.</p>
+          <p>I led UI/UX design. After classmate feedback, I brought chores and events together on the home calendar, made the scheduling controls consistent across both pages, and added five personal color themes.</p>
+          <p>We chose Vite and JavaScript for the frontend and TypeScript for the backend on Vercel. We connected the website to Neon Postgres so roommates could share the same schedules, chores, and expense records.</p>
+        </section>
+      </div>
+    </section>
+
+    <div class="case-study-showcase">
+      <section class="shell case-section case-study-features" aria-labelledby="demo-title">
+        <div class="case-study-feature-layout">
+          <div class="case-study-feature-images">
+            <figure>
+              <img class="case-study-visual" src="assets/roomie-home-panels.png" width="2160" height="1418" loading="lazy" alt="Roomie’s Home page showing the shared schedule, a quiet-hours announcement on the household board, and each roommate’s balance.">
+              <figcaption>Seeing the schedule, announcements, and balances together on Home</figcaption>
+            </figure>
+            <figure>
+              <img class="case-study-visual" src="assets/roomie-chore-rotation.png" width="1080" height="790" loading="lazy" alt="Roomie’s Add a chore form with Take turns selected and Jordan, Alex, and Riley listed in rotation order.">
+              <figcaption>Adding a weekly trash chore and choosing who goes first</figcaption>
+            </figure>
+            <figure>
+              <img class="case-study-visual" src="assets/roomie-shared-expenses.png" width="1760" height="896" loading="lazy" alt="Roomie’s finance screen showing a $24 purchase split and an $8 repayment awaiting confirmation.">
+              <figcaption>Confirming an $8 repayment for shared supplies</figcaption>
+            </figure>
+          </div>
+          <div class="case-study-copy">
+            <h2 id="demo-title">Website features</h2>
+            <h3>Set expectations when moving in</h3>
+            <p>When someone creates a household, Roomie asks about chores, quiet hours, guests, and shared supplies. AI drafts a chore schedule, a house rules note, and a supply list that the roommate can edit before saving.</p>
+            <h3>See what needs attention</h3>
+            <p>The dashboard puts chores and events on one calendar and keeps pinned announcements on the household board, where roommates can find them later. A personalized AI recap highlights what each roommate needs to act on, such as a hosting request or an overdue chore.</p>
+            <h3>Check with roommates before hosting</h3>
+            <p>A roommate planning to host can pick a time and ask the people affected to approve it. The event shows as pending on the shared calendar while roommates approve it or request changes.</p>
+            <h3>Take turns and ask for coverage</h3>
+            <p>Roommates can rotate recurring chores like taking out the trash and see whose turn it is, when it’s due, and whether it’s done. If someone can’t make their turn, they can ask to swap or have someone cover it.</p>
+            <h3>Split purchases and confirm repayment</h3>
+            <p>When someone buys shared supplies, they log the total and choose who’s splitting it. Roomie calculates each share and shows who owes whom. Roommates pay through their preferred payment service, and the balance updates once the recipient confirms they got it.</p>
+            <div class="actions">
+              <a class="button secondary" href="https://roomie-mockup.vercel.app/">Live site</a>
+              <a class="button secondary" href="https://github.com/michaelbertoldo/roomie">Team repo</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-row">
+      <p class="footer-label">Let’s connect</p>
+      <nav class="footer-contact" aria-label="Contact">
+        <a href="tel:+14806887769">Phone</a>
+        <a href="mailto:ashlynne@hawkinsfam.org">Email</a>
+        <a href="https://www.linkedin.com/in/ashlynnehawkins/">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
