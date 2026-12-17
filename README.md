@@ -12,6 +12,8 @@ I’m a Brigham Young University Information Systems student interested in produ
 
 ## Local preview
 
+The portfolio’s layout, components, and writing preferences are documented in the [Portfolio Design Guide](DESIGN-GUIDE.md).
+
 The portfolio uses HTML, CSS, and JavaScript. Run this from the repository root and open [localhost:4173](http://localhost:4173/).
 
 ```sh
